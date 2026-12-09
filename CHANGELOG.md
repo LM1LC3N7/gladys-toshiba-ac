@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Toshiba and Toshiba Carrier (no logo: the terms of use of the Toshiba Carrier site reserve its marks and logos)
@@ -64,7 +66,8 @@ the notes of the version's GitHub Release.
   is down), the Toshiba rate limit honoured (Retry-After, up to one hour).
 - "Test the connection" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-toshiba-ac/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-toshiba-ac/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-toshiba-ac/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-toshiba-ac/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-toshiba-ac/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-toshiba-ac/releases/tag/v0.1.1
