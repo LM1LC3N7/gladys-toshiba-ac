@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Toshiba and Toshiba Carrier (no logo: the terms of use of the Toshiba Carrier site reserve its marks and logos)
+
 ## [0.1.3] - 2026-12-04
 
 ### Security

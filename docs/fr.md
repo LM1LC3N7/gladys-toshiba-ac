@@ -123,3 +123,5 @@ de Kamil Sroka (licence Apache 2.0), utilisée par l'intégration Home Assistant
 Le comportement du pare-feu Toshiba vient des notes de cette intégration et
 du plugin [homebridge-toshiba-home-ac](https://www.npmjs.com/package/homebridge-toshiba-home-ac)
 d'Onur Yuksel (MIT).
+
+Toshiba et Toshiba Carrier, ainsi que leurs logos, sont des marques de leurs titulaires. Cette intégration est non officielle, sans lien avec Toshiba ni avec Toshiba Carrier, et non approuvée par eux.

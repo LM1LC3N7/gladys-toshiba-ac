@@ -95,3 +95,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0.
+
+Toshiba and Toshiba Carrier, and their logos, are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Toshiba nor by Toshiba Carrier.

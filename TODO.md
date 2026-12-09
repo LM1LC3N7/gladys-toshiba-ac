@@ -140,3 +140,4 @@ up to date at the end of every milestone.
 ## Next patch (review minmax-cvc-r1, minors)
 
 - [ ] `test/helpers/coreFeature.js` (or the features test): put back the checks that supported options only have `label`, `sort_order`, `value`, and that `sort_order` is an integer (today only enforced through the core clone, not on GitHub CI).
+- Official logo (rule of Louis 2026-12-05): forbidden. https://www.toshiba-carrier.co.jp/global/terms-of-use.htm: no right to use any displayed mark without the owner's prior written permission; the logos and marks belong to Carrier, its licensors or third parties (no single owner named), so the notice says "their respective owners".

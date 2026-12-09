@@ -115,3 +115,5 @@ Kamil Sroka (Apache License 2.0), used by the Home Assistant integration
 The behaviour of the Toshiba firewall comes from the notes of that integration
 and of the [homebridge-toshiba-home-ac](https://www.npmjs.com/package/homebridge-toshiba-home-ac)
 plugin by Onur Yuksel (MIT).
+
+Toshiba and Toshiba Carrier, and their logos, are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Toshiba nor by Toshiba Carrier.
